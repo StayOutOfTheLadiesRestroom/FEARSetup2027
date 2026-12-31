@@ -1,4 +1,4 @@
-# FEARSetup2026
+# FEARSetup2027
 
 An automated installer designed to simplify setting up **F.E.A.R. (2005)** with community patches, graphical enhancements, gameplay modifications, and optional quality-of-life improvements.
 
